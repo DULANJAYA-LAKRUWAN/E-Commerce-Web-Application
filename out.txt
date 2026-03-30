@@ -1,0 +1,6 @@
+Apache Maven 3.9.10 (5f519b97e944483d878815739f519b2eade0a91d)
+Maven home: C:\Program Files\Apache\Maven\apache-maven-3.9.10
+Java version: 17.0.8, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-17
+Default locale: en_US, platform encoding: Cp1252
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+Terminate batch job (Y/N)? Terminate batch job (Y/N)? 

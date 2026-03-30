@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Database connection settings -->
+        <property name="connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="connection.url">jdbc:mysql://localhost:3306/ecommerce_db?useSSL=false&amp;allowPublicKeyRetrieval=true</property>
+        <property name="connection.username">root</property>
+        <property name="connection.password"></property>
+
+        <!-- Hibernate dialect -->
+        <property name="dialect">org.hibernate.dialect.MySQL8Dialect</property>
+
+        <!-- Echo SQL to stdout -->
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <!-- Update database schema on startup (use 'update' for dev) -->
+        <property name="hbm2ddl.auto">update</property>
+
+        <!-- Entity classes mapping -->
+        <mapping class="com.ecommerce.model.User"/>
+        <mapping class="com.ecommerce.model.Category"/>
+        <mapping class="com.ecommerce.model.Product"/>
+        <mapping class="com.ecommerce.model.Order"/>
+        <mapping class="com.ecommerce.model.OrderItem"/>
+    </session-factory>
+</hibernate-configuration>
